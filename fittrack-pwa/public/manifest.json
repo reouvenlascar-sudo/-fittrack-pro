@@ -1,0 +1,25 @@
+{
+  "short_name": "FitTrack",
+  "name": "FitTrack Pro",
+  "description": "Suivez vos performances, visualisez vos progrès, dépassez vos limites.",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#6c63ff",
+  "background_color": "#0a0a0f",
+  "scope": "/"
+}
